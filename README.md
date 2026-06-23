@@ -23,7 +23,7 @@
 - 核心架构：有限状态机（IState）、单例模式、UnityEvent 事件解耦
 - 数据驱动：ScriptableObject
 - 寻路：A* Pathfinding Project
-- 输入：Unity Input System + Joystick Pack
+- 输入：Unity Input System 
 - 动画/镜头：Cinemachine、DOTween
 - 2D 瓦片：Unity 2D Tilemap Extras
 
@@ -31,7 +31,7 @@
 
 - Unity 2022.3 LTS 或更高兼容版本
 - 建议分辨率：16:9、4:3、21:9
-- 输入设备：键盘鼠标 / 手柄（Joystick Pack 支持）
+- 输入设备：键盘鼠标 
 
 ## 依赖插件
 
@@ -40,7 +40,6 @@
 | 插件/素材 | 用途 | 目标路径 |
 |---|---|---|
 | A* Pathfinding Project | 敌人 AI 寻路与路径规划 | `Assets/AstarPathfindingProject/` |
-| Joystick Pack | 移动端/手柄虚拟摇杆与按键输入 | `Assets/Joystick Pack/` |
 | Tiny RPG Forest | 2D 像素美术素材包（地图、角色等） | `Assets/Tiny RPG Forest/` |
 
 导入后，Unity 会自动解析对应脚本引用与场景中的资源引用。
@@ -65,7 +64,6 @@ Assets/
 ├── Scenes/Scripts/    # 游戏核心脚本（玩家、敌人、Boss、UI、存档等）
 ├── Resources/         # 运行时动态加载资源
 ├── AstarPathfindingProject/  # 需自行导入（已排除）
-├── Joystick Pack/     # 需自行导入（已排除）
 ├── Tiny RPG Forest/   # 需自行导入（已排除）
 ├── Plugins/           # 其他插件（如 DOTween）
 ├── TextMesh Pro/      # 字体与文本
@@ -78,6 +76,3 @@ Assets/
 - 若你未购买上述 Asset Store 资源，请导入功能等价的开源替代方案，或移除相关引用后运行。
 - 项目代码与资源使用方式请遵守各自 License。
 
-## 作者
-
-[你的名字](https://github.com/你的用户名)
