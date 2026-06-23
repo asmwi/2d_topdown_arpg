@@ -49,7 +49,7 @@
 1. 安装 Unity 2022.3 LTS（建议 2022.3.8f1c1 或更高）。
 2. 克隆本仓库：
    ```bash
-   git clone https://github.com/你的用户名/仓库名.git
+   git clone https://github.com/asmwi/2d_topdown_arpg.git
    ```
 3. 打开 Unity Hub，选择 `Add project from disk`，加载仓库目录。
 4. 待 Unity 自动解析 Package Manager 依赖。
