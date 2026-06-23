@@ -71,13 +71,14 @@ desktop.ini
 # 以下资源为 Unity Asset Store 购买的付费插件或美术素材包。
 # 公开上传到 GitHub 前，请确认其 License 是否允许公开分发。
 # 如不允许公开，请取消对应行的注释，从版本控制中排除。
+# 本仓库已排除以下资源，请从 Unity Asset Store 自行导入。
 
-# /Assets/AstarPathfindingProject/
-# /Assets/AstarPathfindingProject.meta
-# /Assets/Joystick Pack/
-# /Assets/Joystick Pack.meta
-# /Assets/Tiny RPG Forest/
-# /Assets/Tiny RPG Forest.meta
+/Assets/AstarPathfindingProject/
+/Assets/AstarPathfindingProject.meta
+/Assets/Joystick Pack/
+/Assets/Joystick Pack.meta
+/Assets/Tiny RPG Forest/
+/Assets/Tiny RPG Forest.meta
 # ===================================== #
 # Project-specific large binary files   #
 # ===================================== #
