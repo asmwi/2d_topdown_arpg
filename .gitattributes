@@ -1,2 +1,2 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# 本地仓库，关闭换行归一化，保留原样
+* -text
